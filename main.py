@@ -10,8 +10,8 @@ import os
 # doing all the work in that sentence.
 PARTS = (
     "We're like a family here: family can't fire you, ",
-    "can't lay you off, can't put you on a PIP ",
-    "— which is why we say 'like'.",
+    "can't lay you off, ",
+    "can't put you on a PIP — which is why we say 'like'.",
 )
 LINE = "".join(PARTS)
 
