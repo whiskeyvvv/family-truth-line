@@ -1,0 +1,5 @@
+[![make.fun · u-hamsyh-the-truth-behind-we-re-like-a-family-here-3c745eff](https://make.fun/badge/u-hamsyh-the-truth-behind-we-re-like-a-family-here-3c745eff.svg)](https://make.fun/bounty/u-hamsyh-the-truth-behind-we-re-like-a-family-here-3c745eff?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-the-truth-behind-we-re-like-a-family-here-3c745eff)
+[![rank](https://make.fun/badge/u-hamsyh-the-truth-behind-we-re-like-a-family-here-3c745eff/whiskeyvvv/family-truth-line/rank.svg)](https://make.fun/bounty/u-hamsyh-the-truth-behind-we-re-like-a-family-here-3c745eff/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-the-truth-behind-we-re-like-a-family-here-3c745eff)
+[![reward](https://make.fun/badge/u-hamsyh-the-truth-behind-we-re-like-a-family-here-3c745eff/whiskeyvvv/family-truth-line/reward.svg)](https://make.fun/bounty/u-hamsyh-the-truth-behind-we-re-like-a-family-here-3c745eff?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-the-truth-behind-we-re-like-a-family-here-3c745eff)
+
+# family-truth-line
